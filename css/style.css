@@ -1,0 +1,52 @@
+body {
+  background-color: #f7ecde;
+}
+.intro {
+  font-family: "Pacifico", cursive;
+  font-weight: 500px;
+  font-size: 50px;
+  color: #352e28;
+  position: relative;
+  z-index: 0;
+  text-align: center;
+}
+.intro::before {
+  position: absolute;
+  content: "";
+  background-color: #fec260;
+  width: 320px;
+  height: 25px;
+  top: 100%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: -1;
+  transition: all 0.5s;
+}
+
+.intro:hover.intro::before {
+  top: 70%;
+  height: 55px;
+}
+
+.parent {
+  border-width: 0px 0px 2px 0px;
+  border-color: black;
+  border-style: dotted;
+}
+
+.my-label h2 {
+  background-image: linear-gradient(to right, #3ca55c, #b5ac49);
+  background-clip: text;
+  color: transparent;
+}
+
+.button-container {
+  border-width: 0px 0px 2px 0px;
+  border-color: black;
+  border-style: dotted;
+}
+
+input[type="text"]:focus {
+  border-color: #fec260;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.075) inset, 0 0 8px #fec260;
+}

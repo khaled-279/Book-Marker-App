@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book Mark</title>
+    <!-- favicon  -->
+    <link
+      rel="shortcut icon"
+      href="./images/Book Mark.png"
+      type="image/x-icon"
+    />
+    <!-- Google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap"
+      rel="stylesheet"
+    />
+    <!-- font awesome icons -->
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <!-- bootstrap css -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <!-- Main style -->
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <section class="intro-section">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12 parent">
+            <h1 class="intro my-5">BookMarker</h1>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="all-inputs my-2">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12">
+            <div class="my-label text-center my-5">
+              <h2 class="fs-3">
+                <i class="fa-solid fa-bookmark"></i>
+                Bookmark your favorite sites
+                <i class="fa-solid fa-bookmark"></i>
+              </h2>
+            </div>
+            <!-- inputs -->
+            <label for="sitename"
+              ><i class="fa-solid fa-book mb-2"></i> Site Name</label
+            >
+            <input
+              type="text"
+              class="form-control mb-2"
+              placeholder="Bookmark Name"
+              id="sitename"
+              oninput="validateName()"
+            />
+            <div class="d-none alert alert-danger" id="myAlert1">
+              <p>Site Name must include 4 characters or more</p>
+            </div>
+            <label for="sitelink"
+              ><i class="fa-solid fa-link mb-2"></i> Site URL</label
+            >
+            <input
+              type="text"
+              class="form-control mb-2"
+              placeholder="Website URL"
+              id="sitelink"
+              oninput="validateLink()"
+            />
+            <div class="d-none alert alert-danger" id="myAlert2">
+              <p>Site URL must end with .com</p>
+            </div>
+            <div class="button-container text-center">
+              <button
+                class="btn btn-danger text-center px-5 mb-3"
+                type="submit"
+                onclick="addSite()"
+              >
+                Submit
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <main class="my-3">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12">
+            <table class="table text-center">
+              <thead>
+                <tr>
+                  <th>Index</th>
+                  <th>Website Name</th>
+                  <th>Visit</th>
+                  <th>Delete</th>
+                </tr>
+              </thead>
+              <tbody id="mybookmark"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </main>
+    <!-- bootstrap js -->
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <!-- Main Js -->
+    <script src="./js/main.js"></script>
+  </body>
+</html>
